@@ -1,7 +1,15 @@
 {
-  "fetchedAt": "2026-12-09T19:34:36.403Z",
+  "fetchedAt": "2026-12-10T11:54:03.386Z",
   "statusFeed": [],
   "blogUpdates": [
+    {
+      "id": "https://azure.microsoft.com/en-us/blog/?p=55747",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azur",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 +0000",
+      "category": "Storage",
+      "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
+    },
     {
       "id": "https://azure.microsoft.com/en-us/blog/?p=55651",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
@@ -73,14 +81,6 @@
       "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
       "category": "AI + machine learning",
       "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/"
-    },
-    {
-      "id": "https://azure.microsoft.com/en-us/blog/?p=54813",
-      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-      "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and ",
-      "publishedAt": "Thu, 05 Nov 2026 16:00:00 +0000",
-      "category": "Compute",
-      "link": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/"
     }
   ],
   "incidentHistory": [
