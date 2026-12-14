@@ -1,7 +1,76 @@
 {
-  "fetchedAt": "2026-12-13T07:09:37.660Z",
-  "statusFeed": [],
+  "fetchedAt": "2026-12-14T02:49:14.430Z",
+  "statusFeed": [
+    {
+      "title": "Azure Storage experiencing issues across multiple regions",
+      "description": "&lt;p&gt;&lt;strong&gt;What happened&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;What we currently understand&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Our investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.&lt;/p&gt;&lt;p&gt;Our initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational.&lt;/p&gt;&lt;p&gt;Based on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Mitigation and recovery&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We continue to observe strong recovery across impacted regions and services, following the broad application of our automated recovery procedure. The activity responsible for triggering the issue has been identified and stopped, and the recovery procedure has now been applied across the impacted storage infrastructure.&lt;/p&gt;&lt;p&gt;Azure Database for PostgreSQL has largely recovered, while SQL DB, Cosmos DB, and other dependent services continue to report strong improvements in availability. A tail of resources may require additional recovery time or intervention before full mitigation is declared.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Next steps&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Our immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.&lt;/p&gt;&lt;p&gt;We are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.&lt;/p&gt;&lt;p&gt;We will continue to provide more updates on overall recovery status or as events warrant.&lt;/p&gt;",
+      "link": "https://azure.status.microsoft/en-us/status/",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 Z",
+      "guid": "azure-storage-experiencing-issues-across-multiple-regions",
+      "categories": [
+        "Web Apps",
+        "Azure Cosmos DB",
+        "Azure Data Explorer",
+        "Container Registry",
+        "Key Vault",
+        "Logic Apps",
+        "Service Bus",
+        "Storage Accounts",
+        "Virtual Machine Scale Sets",
+        "Virtual Machines",
+        "Central US",
+        "East Asia",
+        "East US",
+        "East US 2",
+        "France Central",
+        "Japan East",
+        "Korea Central",
+        "North Central US",
+        "North Europe",
+        "Norway West",
+        "Southeast Asia",
+        "Switzerland North",
+        "West Central US",
+        "West Europe",
+        "Australia Central",
+        "Australia Central 2",
+        "Australia East",
+        "Australia Southeast",
+        "Brazil South",
+        "Canada Central",
+        "Canada East",
+        "Central India",
+        "France South",
+        "Germany North",
+        "Germany West Central",
+        "Japan West",
+        "Korea South",
+        "Norway East",
+        "South Africa North",
+        "South Africa West",
+        "South Central US",
+        "South India",
+        "Switzerland West",
+        "UAE Central",
+        "UAE North",
+        "UK South",
+        "UK West",
+        "West India",
+        "West US",
+        "West US 2",
+        "Public Non-Regional"
+      ]
+    }
+  ],
   "blogUpdates": [
+    {
+      "id": "https://azure.microsoft.com/en-us/blog/?p=55747",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azur",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 +0000",
+      "category": "Storage",
+      "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
+    },
     {
       "id": "https://azure.microsoft.com/en-us/blog/?p=55651",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
@@ -73,14 +142,6 @@
       "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
       "category": "AI + machine learning",
       "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/"
-    },
-    {
-      "id": "https://azure.microsoft.com/en-us/blog/?p=54813",
-      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-      "summary": "Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and ",
-      "publishedAt": "Thu, 05 Nov 2026 16:00:00 +0000",
-      "category": "Compute",
-      "link": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/"
     }
   ],
   "incidentHistory": [
