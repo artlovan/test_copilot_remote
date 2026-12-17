@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T20:30:49.830Z",
+  "fetchedAt": "2026-12-17T03:46:52.697Z",
   "statusFeed": [],
   "blogUpdates": [
     {
@@ -97,13 +97,16 @@
     },
     {
       "id": "YG6T-SK8",
-      "title": "Mitigated - Azure Storage experiencing issues across multiple regions",
-      "description": "What happened?",
+      "title": "Preliminary Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
+      "description": "This is our Preliminary PIR to share what we know so far. After our internal retrospective is completed (generally within 14 days) we will publish a Final PIR with additional details.&nbsp;",
       "severity": "critical",
       "status": "resolved",
       "startedAt": "2026-12-13T00:00:00.000Z",
       "updatedAt": "2026-12-13T00:00:00.000Z",
-      "affectedServices": [],
+      "affectedServices": [
+        "Azure Storage and dependent services",
+        "Failures and unavailability in multiple regions"
+      ],
       "link": "https://azure.status.microsoft/en-us/status/history/#YG6T-SK8"
     },
     {
