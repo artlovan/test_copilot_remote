@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:06:31.595Z",
+  "fetchedAt": "2026-12-22T22:35:53.114Z",
   "statusFeed": [],
   "blogUpdates": [
     {
@@ -86,13 +86,16 @@
   "incidentHistory": [
     {
       "id": "JR7S-M18",
-      "title": "Mitigated - Azure DNS experiencing issues primarily in West Europe",
-      "description": "What happened?&nbsp;",
-      "severity": "informational",
+      "title": "Post Incident Review (PIR) – Azure DNS – Resolution failures and timeouts for multiple services in West Europe",
+      "description": "What happened?",
+      "severity": "critical",
       "status": "resolved",
       "startedAt": "2026-12-14T00:00:00.000Z",
       "updatedAt": "2026-12-14T00:00:00.000Z",
-      "affectedServices": [],
+      "affectedServices": [
+        "Azure DNS",
+        "Resolution failures and timeouts for multiple services in West Europe"
+      ],
       "link": "https://azure.status.microsoft/en-us/status/history/#JR7S-M18"
     },
     {
