@@ -1,7 +1,15 @@
 {
-  "fetchedAt": "2026-12-22T22:35:53.114Z",
+  "fetchedAt": "2026-12-23T03:54:02.705Z",
   "statusFeed": [],
   "blogUpdates": [
+    {
+      "id": "https://azure.microsoft.com/en-us/blog/?p=55905",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog .",
+      "publishedAt": "Mon, 21 Dec 2026 14:00:00 +0000",
+      "category": "AI + machine learning",
+      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+    },
     {
       "id": "https://azure.microsoft.com/en-us/blog/?p=55923",
       "title": "Strengthening security through modernization",
@@ -73,14 +81,6 @@
       "publishedAt": "Tue, 17 Nov 2026 18:35:00 +0000",
       "category": "AI + machine learning",
       "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/"
-    },
-    {
-      "id": "https://azure.microsoft.com/en-us/blog/?p=55002",
-      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-      "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared first on Microsoft Azure Blog .",
-      "publishedAt": "Tue, 17 Nov 2026 18:20:00 +0000",
-      "category": "Compute",
-      "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/"
     }
   ],
   "incidentHistory": [
