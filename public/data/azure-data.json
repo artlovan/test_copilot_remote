@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:22:46.358Z",
+  "fetchedAt": "2026-12-24T03:57:37.075Z",
   "statusFeed": [],
   "blogUpdates": [
     {
@@ -100,8 +100,8 @@
     },
     {
       "id": "YG6T-SK8",
-      "title": "Preliminary Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
-      "description": "This is our Preliminary PIR to share what we know so far. After our internal retrospective is completed (generally within 14 days) we will publish a Final PIR with additional details.&nbsp;",
+      "title": "Post Incident Review (PIR) – Azure Storage and dependent services – Failures and unavailability in multiple regions",
+      "description": "What happened?",
       "severity": "critical",
       "status": "resolved",
       "startedAt": "2026-12-13T00:00:00.000Z",
